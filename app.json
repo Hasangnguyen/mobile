@@ -8,6 +8,7 @@
     "scheme": "myappmolibe",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "entryPoint": "./node_modules/expo/AppEntry.js",
     "ios": {
       "supportsTablet": true
     },
